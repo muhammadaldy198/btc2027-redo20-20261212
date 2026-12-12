@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: MIT
 """Write the one-line 2027 Bitcoin and AI-agent forecast to /output/entry.txt.
 
-Survivor: agents pay for most inference in Bitcoin, metered per token
-at 1 msat in and 2 msat out (pi402, November 12, 2026). First draft
-carried the full per-token clause; the spoken pass cut it to the
-rates only, date last, nothing after the pivot.
+Survivor: agents pay for most inference in Bitcoin, metered at
+1 msat per input token and 2 msat per output token (pi402,
+November 12, 2026). Revised in this session after the spoken
+pass: rates spelled out in full, date last, nothing after it.
 """
 import pathlib
 

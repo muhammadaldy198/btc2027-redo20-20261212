@@ -17,6 +17,11 @@ def test_clean_run_reproduces_line_exactly():
     assert text == LINE + "\n"
 
 
+def test_subjects_named_in_line():
+    assert "Bitcoin" in LINE and "agents" in LINE
+    assert "45% chance" in LINE and "end-2027" in LINE
+
+
 if __name__ == "__main__":
     test_line_shape()
     test_clean_run_reproduces_line_exactly()
